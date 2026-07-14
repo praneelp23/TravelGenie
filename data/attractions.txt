@@ -1,0 +1,451 @@
+Destination,Attraction
+Srinagar,Srinagar Botanical Flower Gardens
+Srinagar,Srinagar Waterfalls Reserve
+Srinagar,Srinagar Green Forest Valley
+Gulmarg,Gulmarg Mist-Covered Valley
+Gulmarg,Gulmarg Panoramic Peak Point
+Gulmarg,Gulmarg Pine Forest Trail
+Pahalgam,Pahalgam Scenic Lake
+Pahalgam,Pahalgam Waterfalls Reserve
+Pahalgam,Pahalgam Green Forest Valley
+Leh,Leh Zipline & Rock Climbing Arena
+Leh,Leh River Rafting Camp
+Leh,Leh Mountain Trekking Base
+Nubra Valley,Nubra Valley Waterfalls Reserve
+Nubra Valley,Nubra Valley Scenic Lake
+Nubra Valley,Nubra Valley Green Forest Valley
+Pangong Tso,Pangong Tso Botanical Flower Gardens
+Pangong Tso,Pangong Tso Green Forest Valley
+Pangong Tso,Pangong Tso Scenic Lake
+Shimla,Shimla Mist-Covered Valley
+Shimla,Shimla Pine Forest Trail
+Shimla,Shimla Himalayan Viewpoint
+Manali,Manali Mist-Covered Valley
+Manali,Manali Panoramic Peak Point
+Manali,Manali Himalayan Viewpoint
+Dharamshala,Dharamshala Historical Shrine
+Dharamshala,Dharamshala Ancient Temple Complex
+Dharamshala,Dharamshala Spiritual Meditation Ashram
+Dalhousie,Dalhousie Panoramic Peak Point
+Dalhousie,Dalhousie Himalayan Viewpoint
+Dalhousie,Dalhousie Pine Forest Trail
+Spiti Valley,Spiti Valley Hanging Bridge Gorge
+Spiti Valley,Spiti Valley River Rafting Camp
+Spiti Valley,Spiti Valley Zipline & Rock Climbing Arena
+Kasol,Kasol Botanical Flower Gardens
+Kasol,Kasol Scenic Lake
+Kasol,Kasol Green Forest Valley
+Rishikesh,Rishikesh Mountain Trekking Base
+Rishikesh,Rishikesh River Rafting Camp
+Rishikesh,Rishikesh Hanging Bridge Gorge
+Nainital,Nainital Panoramic Peak Point
+Nainital,Nainital Himalayan Viewpoint
+Nainital,Nainital Pine Forest Trail
+Mussoorie,Mussoorie Mist-Covered Valley
+Mussoorie,Mussoorie Himalayan Viewpoint
+Mussoorie,Mussoorie Panoramic Peak Point
+Jim Corbett,Jim Corbett Elephant Reserve Sanctuary
+Jim Corbett,Jim Corbett Wildlife Museum
+Jim Corbett,Jim Corbett Bird Watching Wetland
+Auli,Auli River Rafting Camp
+Auli,Auli Mountain Trekking Base
+Auli,Auli Hanging Bridge Gorge
+Haridwar,Haridwar Ancient Temple Complex
+Haridwar,Haridwar Spiritual Meditation Ashram
+Haridwar,Haridwar Historical Shrine
+Kedarnath,Kedarnath Sacred River Bathing Ghat
+Kedarnath,Kedarnath Ancient Temple Complex
+Kedarnath,Kedarnath Historical Shrine
+Badrinath,Badrinath Sacred River Bathing Ghat
+Badrinath,Badrinath Historical Shrine
+Badrinath,Badrinath Spiritual Meditation Ashram
+Amritsar,Amritsar Ancient Royal Palace
+Amritsar,Amritsar War Memorial Hall
+Amritsar,Amritsar Archaeological Ruins
+Chandigarh,Chandigarh Lakeside Walking Promenade
+Chandigarh,Chandigarh Amusement Park Ride
+Chandigarh,Chandigarh State Science Museum
+Agra,Agra Archaeological Ruins
+Agra,Agra War Memorial Hall
+Agra,Agra Heritage Fort & Museum
+Varanasi,Varanasi Ancient Temple Complex
+Varanasi,Varanasi Spiritual Meditation Ashram
+Varanasi,Varanasi Historical Shrine
+Lucknow,Lucknow Lakeside Walking Promenade
+Lucknow,Lucknow Central Shopping Boulevard
+Lucknow,Lucknow State Science Museum
+Mathura,Mathura Spiritual Meditation Ashram
+Mathura,Mathura Sacred River Bathing Ghat
+Mathura,Mathura Ancient Temple Complex
+Vrindavan,Vrindavan Sacred River Bathing Ghat
+Vrindavan,Vrindavan Historical Shrine
+Vrindavan,Vrindavan Spiritual Meditation Ashram
+Ayodhya,Ayodhya Historical Shrine
+Ayodhya,Ayodhya Spiritual Meditation Ashram
+Ayodhya,Ayodhya Ancient Temple Complex
+Prayagraj,Prayagraj Sacred River Bathing Ghat
+Prayagraj,Prayagraj Spiritual Meditation Ashram
+Prayagraj,Prayagraj Historical Shrine
+New Delhi,New Delhi Ancient Royal Palace
+New Delhi,New Delhi Heritage Fort & Museum
+New Delhi,New Delhi Archaeological Ruins
+Jaipur,Jaipur Heritage Fort & Museum
+Jaipur,Jaipur War Memorial Hall
+Jaipur,Jaipur Ancient Royal Palace
+Udaipur,Udaipur Heritage Fort & Museum
+Udaipur,Udaipur Ancient Royal Palace
+Udaipur,Udaipur War Memorial Hall
+Jodhpur,Jodhpur Archaeological Ruins
+Jodhpur,Jodhpur Ancient Royal Palace
+Jodhpur,Jodhpur Heritage Fort & Museum
+Jaisalmer,Jaisalmer Golden Sand Dunes Safari
+Jaisalmer,Jaisalmer Heritage Desert Village
+Jaisalmer,Jaisalmer Camel Riding Camp
+Pushkar,Pushkar Ancient Temple Complex
+Pushkar,Pushkar Spiritual Meditation Ashram
+Pushkar,Pushkar Historical Shrine
+Mount Abu,Mount Abu Mist-Covered Valley
+Mount Abu,Mount Abu Himalayan Viewpoint
+Mount Abu,Mount Abu Panoramic Peak Point
+Bikaner,Bikaner Archaeological Ruins
+Bikaner,Bikaner Ancient Royal Palace
+Bikaner,Bikaner Heritage Fort & Museum
+Ranthambore,Ranthambore Tiger Safari Trail
+Ranthambore,Ranthambore Elephant Reserve Sanctuary
+Ranthambore,Ranthambore Wildlife Museum
+Ahmedabad,Ahmedabad State Science Museum
+Ahmedabad,Ahmedabad Central Shopping Boulevard
+Ahmedabad,Ahmedabad Lakeside Walking Promenade
+Kutch,Kutch Golden Sand Dunes Safari
+Kutch,Kutch Heritage Desert Village
+Kutch,Kutch Camel Riding Camp
+Gir,Gir Wildlife Museum
+Gir,Gir Bird Watching Wetland
+Gir,Gir Tiger Safari Trail
+Somnath,Somnath Historical Shrine
+Somnath,Somnath Ancient Temple Complex
+Somnath,Somnath Sacred River Bathing Ghat
+Dwarka,Dwarka Historical Shrine
+Dwarka,Dwarka Spiritual Meditation Ashram
+Dwarka,Dwarka Ancient Temple Complex
+Statue of Unity,Statue of Unity Archaeological Ruins
+Statue of Unity,Statue of Unity Heritage Fort & Museum
+Statue of Unity,Statue of Unity War Memorial Hall
+Mumbai,Mumbai Central Shopping Boulevard
+Mumbai,Mumbai Amusement Park Ride
+Mumbai,Mumbai Lakeside Walking Promenade
+Pune,Pune Central Shopping Boulevard
+Pune,Pune Amusement Park Ride
+Pune,Pune Lakeside Walking Promenade
+Lonavala,Lonavala Panoramic Peak Point
+Lonavala,Lonavala Mist-Covered Valley
+Lonavala,Lonavala Pine Forest Trail
+Mahabaleshwar,Mahabaleshwar Panoramic Peak Point
+Mahabaleshwar,Mahabaleshwar Mist-Covered Valley
+Mahabaleshwar,Mahabaleshwar Himalayan Viewpoint
+Ajanta Ellora,Ajanta Ellora Heritage Fort & Museum
+Ajanta Ellora,Ajanta Ellora Archaeological Ruins
+Ajanta Ellora,Ajanta Ellora War Memorial Hall
+Nashik,Nashik Spiritual Meditation Ashram
+Nashik,Nashik Sacred River Bathing Ghat
+Nashik,Nashik Ancient Temple Complex
+Panchgani,Panchgani Panoramic Peak Point
+Panchgani,Panchgani Pine Forest Trail
+Panchgani,Panchgani Himalayan Viewpoint
+Shirdi,Shirdi Historical Shrine
+Shirdi,Shirdi Sacred River Bathing Ghat
+Shirdi,Shirdi Ancient Temple Complex
+Alibaug,Alibaug Sunset Marine Walk
+Alibaug,Alibaug Water Sports Harbor
+Alibaug,Alibaug Golden Sand Beach
+North Goa,North Goa Golden Sand Beach
+North Goa,North Goa Sunset Marine Walk
+North Goa,North Goa Water Sports Harbor
+South Goa,South Goa Water Sports Harbor
+South Goa,South Goa Coastal Lighthouse
+South Goa,South Goa Sunset Marine Walk
+Panjim,Panjim Ancient Royal Palace
+Panjim,Panjim Heritage Fort & Museum
+Panjim,Panjim War Memorial Hall
+Daman,Daman Golden Sand Beach
+Daman,Daman Coastal Lighthouse
+Daman,Daman Water Sports Harbor
+Diu,Diu Water Sports Harbor
+Diu,Diu Sunset Marine Walk
+Diu,Diu Golden Sand Beach
+Bhopal,Bhopal Amusement Park Ride
+Bhopal,Bhopal Lakeside Walking Promenade
+Bhopal,Bhopal State Science Museum
+Indore,Indore Central Shopping Boulevard
+Indore,Indore Lakeside Walking Promenade
+Indore,Indore Amusement Park Ride
+Khajuraho,Khajuraho Heritage Fort & Museum
+Khajuraho,Khajuraho Ancient Royal Palace
+Khajuraho,Khajuraho Archaeological Ruins
+Ujjain,Ujjain Historical Shrine
+Ujjain,Ujjain Ancient Temple Complex
+Ujjain,Ujjain Spiritual Meditation Ashram
+Bandhavgarh,Bandhavgarh Wildlife Museum
+Bandhavgarh,Bandhavgarh Tiger Safari Trail
+Bandhavgarh,Bandhavgarh Bird Watching Wetland
+Kanha,Kanha Bird Watching Wetland
+Kanha,Kanha Wildlife Museum
+Kanha,Kanha Tiger Safari Trail
+Pachmarhi,Pachmarhi Mist-Covered Valley
+Pachmarhi,Pachmarhi Panoramic Peak Point
+Pachmarhi,Pachmarhi Himalayan Viewpoint
+Gwalior,Gwalior Archaeological Ruins
+Gwalior,Gwalior Heritage Fort & Museum
+Gwalior,Gwalior War Memorial Hall
+Raipur,Raipur Amusement Park Ride
+Raipur,Raipur Lakeside Walking Promenade
+Raipur,Raipur Central Shopping Boulevard
+Chitrakote,Chitrakote Botanical Flower Gardens
+Chitrakote,Chitrakote Green Forest Valley
+Chitrakote,Chitrakote Scenic Lake
+Jagdalpur,Jagdalpur Waterfalls Reserve
+Jagdalpur,Jagdalpur Botanical Flower Gardens
+Jagdalpur,Jagdalpur Scenic Lake
+Kolkata,Kolkata Amusement Park Ride
+Kolkata,Kolkata Central Shopping Boulevard
+Kolkata,Kolkata Lakeside Walking Promenade
+Darjeeling,Darjeeling Pine Forest Trail
+Darjeeling,Darjeeling Mist-Covered Valley
+Darjeeling,Darjeeling Himalayan Viewpoint
+Sundarbans,Sundarbans Wildlife Museum
+Sundarbans,Sundarbans Elephant Reserve Sanctuary
+Sundarbans,Sundarbans Tiger Safari Trail
+Digha,Digha Water Sports Harbor
+Digha,Digha Coastal Lighthouse
+Digha,Digha Sunset Marine Walk
+Siliguri,Siliguri Amusement Park Ride
+Siliguri,Siliguri State Science Museum
+Siliguri,Siliguri Central Shopping Boulevard
+Kalimpong,Kalimpong Panoramic Peak Point
+Kalimpong,Kalimpong Pine Forest Trail
+Kalimpong,Kalimpong Mist-Covered Valley
+Bhubaneswar,Bhubaneswar Historical Shrine
+Bhubaneswar,Bhubaneswar Sacred River Bathing Ghat
+Bhubaneswar,Bhubaneswar Spiritual Meditation Ashram
+Puri,Puri Sacred River Bathing Ghat
+Puri,Puri Spiritual Meditation Ashram
+Puri,Puri Ancient Temple Complex
+Konark,Konark Heritage Fort & Museum
+Konark,Konark War Memorial Hall
+Konark,Konark Archaeological Ruins
+Chilika Lake,Chilika Lake Scenic Lake
+Chilika Lake,Chilika Lake Waterfalls Reserve
+Chilika Lake,Chilika Lake Botanical Flower Gardens
+Cuttack,Cuttack Archaeological Ruins
+Cuttack,Cuttack Heritage Fort & Museum
+Cuttack,Cuttack Ancient Royal Palace
+Patna,Patna Central Shopping Boulevard
+Patna,Patna Lakeside Walking Promenade
+Patna,Patna Amusement Park Ride
+Bodh Gaya,Bodh Gaya Sacred River Bathing Ghat
+Bodh Gaya,Bodh Gaya Historical Shrine
+Bodh Gaya,Bodh Gaya Ancient Temple Complex
+Nalanda,Nalanda Ancient Royal Palace
+Nalanda,Nalanda Archaeological Ruins
+Nalanda,Nalanda Heritage Fort & Museum
+Rajgir,Rajgir Heritage Fort & Museum
+Rajgir,Rajgir War Memorial Hall
+Rajgir,Rajgir Ancient Royal Palace
+Ranchi,Ranchi Scenic Lake
+Ranchi,Ranchi Green Forest Valley
+Ranchi,Ranchi Botanical Flower Gardens
+Deoghar,Deoghar Historical Shrine
+Deoghar,Deoghar Sacred River Bathing Ghat
+Deoghar,Deoghar Ancient Temple Complex
+Hazaribagh,Hazaribagh Green Forest Valley
+Hazaribagh,Hazaribagh Scenic Lake
+Hazaribagh,Hazaribagh Botanical Flower Gardens
+Gangtok,Gangtok Panoramic Peak Point
+Gangtok,Gangtok Mist-Covered Valley
+Gangtok,Gangtok Pine Forest Trail
+Pelling,Pelling Scenic Lake
+Pelling,Pelling Botanical Flower Gardens
+Pelling,Pelling Green Forest Valley
+Nathu La,Nathu La Zipline & Rock Climbing Arena
+Nathu La,Nathu La Mountain Trekking Base
+Nathu La,Nathu La River Rafting Camp
+Lachung,Lachung Waterfalls Reserve
+Lachung,Lachung Botanical Flower Gardens
+Lachung,Lachung Scenic Lake
+Lachen,Lachen Botanical Flower Gardens
+Lachen,Lachen Waterfalls Reserve
+Lachen,Lachen Green Forest Valley
+Guwahati,Guwahati Central Shopping Boulevard
+Guwahati,Guwahati Lakeside Walking Promenade
+Guwahati,Guwahati State Science Museum
+Kaziranga,Kaziranga Tiger Safari Trail
+Kaziranga,Kaziranga Bird Watching Wetland
+Kaziranga,Kaziranga Elephant Reserve Sanctuary
+Majuli,Majuli Green Forest Valley
+Majuli,Majuli Waterfalls Reserve
+Majuli,Majuli Botanical Flower Gardens
+Shillong,Shillong Pine Forest Trail
+Shillong,Shillong Mist-Covered Valley
+Shillong,Shillong Panoramic Peak Point
+Cherrapunji,Cherrapunji Waterfalls Reserve
+Cherrapunji,Cherrapunji Scenic Lake
+Cherrapunji,Cherrapunji Green Forest Valley
+Dawki,Dawki Green Forest Valley
+Dawki,Dawki Waterfalls Reserve
+Dawki,Dawki Botanical Flower Gardens
+Tawang,Tawang Sacred River Bathing Ghat
+Tawang,Tawang Historical Shrine
+Tawang,Tawang Ancient Temple Complex
+Ziro Valley,Ziro Valley Waterfalls Reserve
+Ziro Valley,Ziro Valley Green Forest Valley
+Ziro Valley,Ziro Valley Scenic Lake
+Kohima,Kohima Archaeological Ruins
+Kohima,Kohima Ancient Royal Palace
+Kohima,Kohima Heritage Fort & Museum
+Dimapur,Dimapur Central Shopping Boulevard
+Dimapur,Dimapur State Science Museum
+Dimapur,Dimapur Amusement Park Ride
+Agartala,Agartala Archaeological Ruins
+Agartala,Agartala Ancient Royal Palace
+Agartala,Agartala Heritage Fort & Museum
+Aizawl,Aizawl Scenic Lake
+Aizawl,Aizawl Green Forest Valley
+Aizawl,Aizawl Waterfalls Reserve
+Imphal,Imphal Archaeological Ruins
+Imphal,Imphal Heritage Fort & Museum
+Imphal,Imphal Ancient Royal Palace
+Hyderabad,Hyderabad Heritage Fort & Museum
+Hyderabad,Hyderabad Ancient Royal Palace
+Hyderabad,Hyderabad Archaeological Ruins
+Warangal,Warangal Ancient Royal Palace
+Warangal,Warangal Heritage Fort & Museum
+Warangal,Warangal War Memorial Hall
+Visakhapatnam,Visakhapatnam Coastal Lighthouse
+Visakhapatnam,Visakhapatnam Water Sports Harbor
+Visakhapatnam,Visakhapatnam Sunset Marine Walk
+Tirupati,Tirupati Sacred River Bathing Ghat
+Tirupati,Tirupati Spiritual Meditation Ashram
+Tirupati,Tirupati Historical Shrine
+Araku Valley,Araku Valley Himalayan Viewpoint
+Araku Valley,Araku Valley Panoramic Peak Point
+Araku Valley,Araku Valley Mist-Covered Valley
+Vijayawada,Vijayawada State Science Museum
+Vijayawada,Vijayawada Amusement Park Ride
+Vijayawada,Vijayawada Lakeside Walking Promenade
+Amaravati,Amaravati Sacred River Bathing Ghat
+Amaravati,Amaravati Ancient Temple Complex
+Amaravati,Amaravati Spiritual Meditation Ashram
+Bengaluru,Bengaluru Amusement Park Ride
+Bengaluru,Bengaluru Lakeside Walking Promenade
+Bengaluru,Bengaluru State Science Museum
+Mysuru,Mysuru Ancient Royal Palace
+Mysuru,Mysuru War Memorial Hall
+Mysuru,Mysuru Heritage Fort & Museum
+Coorg,Coorg Botanical Flower Gardens
+Coorg,Coorg Waterfalls Reserve
+Coorg,Coorg Scenic Lake
+Hampi,Hampi Ancient Royal Palace
+Hampi,Hampi Archaeological Ruins
+Hampi,Hampi War Memorial Hall
+Gokarna,Gokarna Golden Sand Beach
+Gokarna,Gokarna Coastal Lighthouse
+Gokarna,Gokarna Sunset Marine Walk
+Chikmagalur,Chikmagalur Pine Forest Trail
+Chikmagalur,Chikmagalur Himalayan Viewpoint
+Chikmagalur,Chikmagalur Mist-Covered Valley
+Udupi,Udupi Sacred River Bathing Ghat
+Udupi,Udupi Spiritual Meditation Ashram
+Udupi,Udupi Ancient Temple Complex
+Bandipur,Bandipur Bird Watching Wetland
+Bandipur,Bandipur Elephant Reserve Sanctuary
+Bandipur,Bandipur Tiger Safari Trail
+Dandeli,Dandeli Mountain Trekking Base
+Dandeli,Dandeli Zipline & Rock Climbing Arena
+Dandeli,Dandeli Hanging Bridge Gorge
+Chennai,Chennai Amusement Park Ride
+Chennai,Chennai State Science Museum
+Chennai,Chennai Lakeside Walking Promenade
+Ooty,Ooty Mist-Covered Valley
+Ooty,Ooty Panoramic Peak Point
+Ooty,Ooty Himalayan Viewpoint
+Kodaikanal,Kodaikanal Pine Forest Trail
+Kodaikanal,Kodaikanal Mist-Covered Valley
+Kodaikanal,Kodaikanal Panoramic Peak Point
+Mahabalipuram,Mahabalipuram Heritage Fort & Museum
+Mahabalipuram,Mahabalipuram Ancient Royal Palace
+Mahabalipuram,Mahabalipuram Archaeological Ruins
+Madurai,Madurai Ancient Temple Complex
+Madurai,Madurai Historical Shrine
+Madurai,Madurai Spiritual Meditation Ashram
+Rameswaram,Rameswaram Sacred River Bathing Ghat
+Rameswaram,Rameswaram Historical Shrine
+Rameswaram,Rameswaram Spiritual Meditation Ashram
+Kanyakumari,Kanyakumari Botanical Flower Gardens
+Kanyakumari,Kanyakumari Green Forest Valley
+Kanyakumari,Kanyakumari Scenic Lake
+Coimbatore,Coimbatore Central Shopping Boulevard
+Coimbatore,Coimbatore Amusement Park Ride
+Coimbatore,Coimbatore State Science Museum
+Thanjavur,Thanjavur Archaeological Ruins
+Thanjavur,Thanjavur War Memorial Hall
+Thanjavur,Thanjavur Ancient Royal Palace
+Yercaud,Yercaud Mist-Covered Valley
+Yercaud,Yercaud Pine Forest Trail
+Yercaud,Yercaud Himalayan Viewpoint
+Kochi,Kochi Ancient Royal Palace
+Kochi,Kochi Archaeological Ruins
+Kochi,Kochi Heritage Fort & Museum
+Munnar,Munnar Himalayan Viewpoint
+Munnar,Munnar Panoramic Peak Point
+Munnar,Munnar Mist-Covered Valley
+Alleppey,Alleppey Scenic Lake
+Alleppey,Alleppey Green Forest Valley
+Alleppey,Alleppey Botanical Flower Gardens
+Wayanad,Wayanad Green Forest Valley
+Wayanad,Wayanad Waterfalls Reserve
+Wayanad,Wayanad Scenic Lake
+Thiruvananthapuram,Thiruvananthapuram Amusement Park Ride
+Thiruvananthapuram,Thiruvananthapuram Central Shopping Boulevard
+Thiruvananthapuram,Thiruvananthapuram State Science Museum
+Kovalam,Kovalam Water Sports Harbor
+Kovalam,Kovalam Sunset Marine Walk
+Kovalam,Kovalam Coastal Lighthouse
+Thekkady,Thekkady Wildlife Museum
+Thekkady,Thekkady Tiger Safari Trail
+Thekkady,Thekkady Bird Watching Wetland
+Varkala,Varkala Water Sports Harbor
+Varkala,Varkala Golden Sand Beach
+Varkala,Varkala Coastal Lighthouse
+Kumarakom,Kumarakom Scenic Lake
+Kumarakom,Kumarakom Waterfalls Reserve
+Kumarakom,Kumarakom Green Forest Valley
+Bekal,Bekal Archaeological Ruins
+Bekal,Bekal Heritage Fort & Museum
+Bekal,Bekal War Memorial Hall
+Port Blair,Port Blair Heritage Fort & Museum
+Port Blair,Port Blair Ancient Royal Palace
+Port Blair,Port Blair War Memorial Hall
+Havelock Island,Havelock Island Sunset Marine Walk
+Havelock Island,Havelock Island Water Sports Harbor
+Havelock Island,Havelock Island Golden Sand Beach
+Neil Island,Neil Island Water Sports Harbor
+Neil Island,Neil Island Coastal Lighthouse
+Neil Island,Neil Island Sunset Marine Walk
+Baratang Island,Baratang Island Waterfalls Reserve
+Baratang Island,Baratang Island Botanical Flower Gardens
+Baratang Island,Baratang Island Scenic Lake
+Agatti,Agatti Coastal Lighthouse
+Agatti,Agatti Golden Sand Beach
+Agatti,Agatti Sunset Marine Walk
+Bangaram,Bangaram Sunset Marine Walk
+Bangaram,Bangaram Golden Sand Beach
+Bangaram,Bangaram Coastal Lighthouse
+Kavaratti,Kavaratti Coastal Lighthouse
+Kavaratti,Kavaratti Golden Sand Beach
+Kavaratti,Kavaratti Sunset Marine Walk
+Puducherry,Puducherry Coastal Lighthouse
+Puducherry,Puducherry Sunset Marine Walk
+Puducherry,Puducherry Golden Sand Beach
+Auroville,Auroville Spiritual Meditation Ashram
+Auroville,Auroville Sacred River Bathing Ghat
+Auroville,Auroville Historical Shrine

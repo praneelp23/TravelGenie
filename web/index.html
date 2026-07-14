@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGenie AI - Personalized Travel Planner</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo-area">
+                <span class="logo-wand">✨</span>
+                <div class="logo-text">
+                    <h1>TRAVELGENIE AI</h1>
+                    <p>Personalized Travel Planner Powered by C Core Scoring</p>
+                </div>
+            </div>
+            <button id="view-history-btn" class="secondary-btn">View Previous Plans 🕒</button>
+        </header>
+
+        <!-- Main Workspace -->
+        <main class="dashboard-grid">
+            
+            <!-- Panel Left: Trip Preferences -->
+            <section class="panel-card preferences-panel">
+                <div class="panel-header">
+                    <h2>Where shall we go? 🗺️</h2>
+                    <p>Customize your trip preferences below</p>
+                </div>
+                
+                <form id="preferences-form" class="preferences-form">
+                    <!-- User Name -->
+                    <div class="form-group">
+                        <label for="username">Your Name</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your name" required value="Pranav">
+                    </div>
+
+                    <!-- Budget Slider -->
+                    <div class="form-group">
+                        <div class="label-row">
+                            <label for="budget">Travel Budget (INR)</label>
+                            <span id="budget-val" class="badge-value">₹25,000</span>
+                        </div>
+                        <input type="range" id="budget" name="budget" min="5000" max="100000" step="1000" value="25000">
+                        <div class="slider-labels">
+                            <span>₹5,000</span>
+                            <span>₹50,000</span>
+                            <span>₹100,000</span>
+                        </div>
+                    </div>
+
+                    <!-- Days & Month Row -->
+                    <div class="form-row">
+                        <div class="form-group half-width">
+                            <label for="days">Number of Days</label>
+                            <input type="number" id="days" name="days" min="1" max="15" value="4" required>
+                        </div>
+                        <div class="form-group half-width">
+                            <label for="travel-month">Month of Travel</label>
+                            <select id="travel-month" name="travel_month">
+                                <option value="1">January</option>
+                                <option value="2">February</option>
+                                <option value="3">March</option>
+                                <option value="4">April</option>
+                                <option value="5">May</option>
+                                <option value="6" selected>June</option>
+                                <option value="7">July</option>
+                                <option value="8">August</option>
+                                <option value="9">September</option>
+                                <option value="10">October</option>
+                                <option value="11">November</option>
+                                <option value="12">December</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Family Toggle -->
+                    <div class="form-group toggle-group">
+                        <div class="toggle-label-desc">
+                            <span class="toggle-title">Family Friendly Trip</span>
+                            <span class="toggle-desc">Filters out locations not suited for families</span>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="family-friendly" checked>
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+
+                    <!-- Trip Category (Grid Selectors) -->
+                    <div class="form-group">
+                        <label>Select Category</label>
+                        <div class="category-grid" id="category-grid">
+                            <div class="cat-card active" data-id="1">
+                                <span class="cat-icon">🌲</span>
+                                <span class="cat-name">Nature</span>
+                            </div>
+                            <div class="cat-card" data-id="2">
+                                <span class="cat-icon">🏔️</span>
+                                <span class="cat-name">Hill Station</span>
+                            </div>
+                            <div class="cat-card" data-id="3">
+                                <span class="cat-icon">🏖️</span>
+                                <span class="cat-name">Beach</span>
+                            </div>
+                            <div class="cat-card" data-id="4">
+                                <span class="cat-icon">🧗</span>
+                                <span class="cat-name">Adventure</span>
+                            </div>
+                            <div class="cat-card" data-id="5">
+                                <span class="cat-icon">🕉️</span>
+                                <span class="cat-name">Spiritual</span>
+                            </div>
+                            <div class="cat-card" data-id="6">
+                                <span class="cat-icon">🦁</span>
+                                <span class="cat-name">Wildlife</span>
+                            </div>
+                            <div class="cat-card" data-id="7">
+                                <span class="cat-icon">🏰</span>
+                                <span class="cat-name">Historical</span>
+                            </div>
+                            <div class="cat-card" data-id="8">
+                                <span class="cat-icon">🏙️</span>
+                                <span class="cat-name">City</span>
+                            </div>
+                            <div class="cat-card" data-id="9">
+                                <span class="cat-icon">🐪</span>
+                                <span class="cat-name">Desert</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="primary-btn">Generate AI Travel Plan ✨</button>
+                </form>
+            </section>
+            
+            <!-- Panel Right: Results & Itinerary -->
+            <section class="panel-card results-panel" id="results-section">
+                <!-- Welcome/Empty State -->
+                <div class="empty-state" id="empty-state">
+                    <div class="empty-icon">🔮</div>
+                    <h3>Your Recommendation Awaits</h3>
+                    <p>Enter your details and click "Generate AI Travel Plan" to run our advanced C multi-factor matching model.</p>
+                </div>
+
+                <!-- Loading State -->
+                <div class="loading-state hidden" id="loading-state">
+                    <div class="spinner"></div>
+                    <h3>Genie is thinking... 🧞</h3>
+                    <p>Running scoring algorithm and generating custom itinerary...</p>
+                </div>
+
+                <!-- Recommendation Loaded State -->
+                <div class="results-content hidden" id="results-content">
+                    
+                    <!-- Destination Header -->
+                    <div class="dest-banner">
+                        <div class="dest-badge">TOP MATCH Recommendation</div>
+                        <h2 id="result-dest-name">Manali</h2>
+                        <p id="result-dest-state">Himachal Pradesh</p>
+                        
+                        <div class="dest-meta-row">
+                            <span class="meta-item"><span class="meta-icon">🏷️</span> <span id="result-dest-cat">Hill Station</span></span>
+                            <span class="meta-item"><span class="meta-icon">⏳</span> <span id="result-dest-days">3 Days</span></span>
+                            <span class="meta-item"><span class="meta-icon">👪</span> <span id="result-dest-family">Family-Friendly</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Scores & Weather Split -->
+                    <div class="results-row-split">
+                        
+                        <!-- AI Match Score Card -->
+                        <div class="mini-card score-card">
+                            <div class="circular-progress">
+                                <div class="value-container" id="match-percentage">92%</div>
+                            </div>
+                            <div class="score-desc">
+                                <h4>AI Match Score</h4>
+                                <p>Optimal alignment with budget, category, season, and weather suitability.</p>
+                            </div>
+                        </div>
+
+                        <!-- Weather Info Card -->
+                        <div class="mini-card weather-card">
+                            <div class="weather-summary">
+                                <span class="weather-temp-num" id="weather-temp">18.5°C</span>
+                                <span class="weather-status-badge" id="weather-status">Pleasant ☀️</span>
+                            </div>
+                            <p class="weather-desc">State-wide average retrieved from OpenWeather API coordinates.</p>
+                        </div>
+                    </div>
+
+                    <!-- Options Selector (Hotels & Transports) -->
+                    <div class="selectors-section">
+                        <h3>Bookings & Accommodation</h3>
+                        
+                        <div class="selectors-row">
+                            <div class="select-group">
+                                <label for="hotel-select">Select Hotel</label>
+                                <select id="hotel-select"></select>
+                            </div>
+                            
+                            <div class="select-group">
+                                <label for="transport-select">Select Transport</label>
+                                <select id="transport-select"></select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Expense Estimator -->
+                    <div class="expense-section">
+                        <div class="expense-header">
+                            <h3>Estimated Expenses</h3>
+                            <span id="budget-status" class="budget-badge-ok">Within Budget</span>
+                        </div>
+                        
+                        <!-- Cost Bar chart -->
+                        <div class="cost-bar">
+                            <div class="cost-segment transport-bar" style="width: 25%" title="Transport"></div>
+                            <div class="cost-segment hotel-bar" style="width: 45%" title="Hotel Stay"></div>
+                            <div class="cost-segment food-bar" style="width: 30%" title="Food & Activities"></div>
+                        </div>
+                        
+                        <div class="cost-breakdown-labels">
+                            <span class="legend-item"><span class="legend-color transport-color"></span> Transport: <b id="cost-trans">₹1,500</b></span>
+                            <span class="legend-item"><span class="legend-color hotel-color"></span> Hotel Stay: <b id="cost-hotel">₹9,000</b></span>
+                            <span class="legend-item"><span class="legend-color food-color"></span> Food & Spots: <b id="cost-food">₹5,400</b></span>
+                        </div>
+
+                        <div class="cost-totals-row">
+                            <div class="cost-total-box">
+                                <span class="total-label">Total Estimated Cost</span>
+                                <span class="total-amount" id="total-estimated-cost">₹15,900</span>
+                            </div>
+                            <div class="cost-total-box">
+                                <span class="total-label">Remaining Balance</span>
+                                <span class="total-amount" id="remaining-balance">₹9,100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day-Wise Itinerary -->
+                    <div class="itinerary-section">
+                        <h3>Day-Wise Travel Itinerary</h3>
+                        <div class="itinerary-tabs" id="itinerary-tabs">
+                            <!-- Tabs dynamically populated -->
+                        </div>
+                        <div class="itinerary-details-box" id="itinerary-details">
+                            <!-- Card Content dynamically populated -->
+                        </div>
+                    </div>
+
+                    <!-- Quick Alternative Options -->
+                    <div class="alternatives-section">
+                        <h3>Alternative Destinations</h3>
+                        <div class="alternatives-list" id="alternatives-list">
+                            <!-- Alternatives list -->
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+        
+        <!-- Bottom / Sliding History Sheet -->
+        <div class="history-modal" id="history-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Planned Trips Archive 🕒</h2>
+                    <button class="close-btn" id="close-history-btn">✕</button>
+                </div>
+                <div class="history-list-box">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Traveler Name</th>
+                                <th>Destination</th>
+                                <th>Plan Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-tbody">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+<!-- Application Logic -->
+<script src="app.js"></script>
+</html>

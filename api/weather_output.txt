@@ -1,0 +1,36 @@
+State,Temp,Condition
+Jammu & Kashmir,18.4,Pleasant
+Ladakh,7.2,Clear
+Himachal Pradesh,21.5,Clear
+Uttarakhand,24.5,Clear
+Punjab,37.5,Sunny
+Chandigarh,30.3,Sunny
+Uttar Pradesh,35.1,Rainy
+Delhi,39.6,Partly Cloudy
+Rajasthan,35.1,Clear
+Gujarat,37.2,Clear
+Maharashtra,30.5,Drizzle
+Goa,31.7,Drizzle
+Dadra & Nagar Haveli and Daman & Diu,28.5,Drizzle
+Madhya Pradesh,33.7,Sunny
+Chhattisgarh,33.2,Partly Cloudy
+West Bengal,28.4,Rainy
+Odisha,30.1,Drizzle
+Bihar,32.7,Sunny
+Jharkhand,28.6,Rainy
+Sikkim,17.0,Rainy
+Assam,29.3,Drizzle
+Meghalaya,21.8,Partly Cloudy
+Arunachal Pradesh,23.2,Partly Cloudy
+Nagaland,24.4,Partly Cloudy
+Tripura,27.8,Partly Cloudy
+Mizoram,24.6,Drizzle
+Manipur,25.0,Rainy
+Telangana,32.0,Partly Cloudy
+Andhra Pradesh,33.5,Rainy
+Karnataka,26.3,Rainy
+Tamil Nadu,30.1,Sunny
+Kerala,26.9,Drizzle
+Andaman & Nicobar Islands,28.1,Rainy
+Lakshadweep,30.8,Pleasant
+Puducherry,30.3,Clear

@@ -1,0 +1,151 @@
+Destination,State,Category,Budget,Days,BestSeason,FamilyFriendly
+Srinagar,Jammu & Kashmir,Nature,15000,3,April-October,Yes
+Gulmarg,Jammu & Kashmir,Hill Station,18000,3,December-March,Yes
+Pahalgam,Jammu & Kashmir,Nature,14000,3,March-November,Yes
+Leh,Ladakh,Adventure,20000,3,May-September,No
+Nubra Valley,Ladakh,Nature,22000,3,June-September,Yes
+Pangong Tso,Ladakh,Nature,20000,3,May-September,No
+Shimla,Himachal Pradesh,Hill Station,12000,3,March-June,Yes
+Manali,Himachal Pradesh,Hill Station,14000,3,October-June,Yes
+Dharamshala,Himachal Pradesh,Spiritual,10000,3,March-June,Yes
+Dalhousie,Himachal Pradesh,Hill Station,13000,3,March-May,Yes
+Spiti Valley,Himachal Pradesh,Adventure,18000,3,May-October,No
+Kasol,Himachal Pradesh,Nature,9000,3,March-May,No
+Rishikesh,Uttarakhand,Adventure,8000,3,September-November,Yes
+Nainital,Uttarakhand,Hill Station,11000,3,March-June,Yes
+Mussoorie,Uttarakhand,Hill Station,12000,3,April-June,Yes
+Jim Corbett,Uttarakhand,Wildlife,15000,3,November-June,Yes
+Auli,Uttarakhand,Adventure,16000,3,December-March,Yes
+Haridwar,Uttarakhand,Spiritual,7000,3,October-March,Yes
+Kedarnath,Uttarakhand,Spiritual,14000,3,May-October,Yes
+Badrinath,Uttarakhand,Spiritual,14000,3,May-October,Yes
+Amritsar,Punjab,Historical,9000,3,October-March,Yes
+Chandigarh,Chandigarh,City,10000,3,August-November,Yes
+Agra,Uttar Pradesh,Historical,8000,3,October-March,Yes
+Varanasi,Uttar Pradesh,Spiritual,9000,3,October-March,Yes
+Lucknow,Uttar Pradesh,City,8000,3,October-March,Yes
+Mathura,Uttar Pradesh,Spiritual,7000,3,October-March,Yes
+Vrindavan,Uttar Pradesh,Spiritual,7000,3,October-March,Yes
+Ayodhya,Uttar Pradesh,Spiritual,8000,3,October-March,Yes
+Prayagraj,Uttar Pradesh,Spiritual,8000,3,October-March,Yes
+New Delhi,Delhi,Historical,10000,3,October-March,Yes
+Jaipur,Rajasthan,Historical,12000,3,October-March,Yes
+Udaipur,Rajasthan,Historical,14000,3,September-March,Yes
+Jodhpur,Rajasthan,Historical,11000,3,October-March,Yes
+Jaisalmer,Rajasthan,Desert,15000,3,November-March,Yes
+Pushkar,Rajasthan,Spiritual,8000,3,October-March,Yes
+Mount Abu,Rajasthan,Hill Station,10000,3,November-June,Yes
+Bikaner,Rajasthan,Historical,10000,3,October-March,Yes
+Ranthambore,Rajasthan,Wildlife,16000,3,October-June,Yes
+Ahmedabad,Gujarat,City,10000,3,October-March,Yes
+Kutch,Gujarat,Desert,14000,3,November-February,Yes
+Gir,Gujarat,Wildlife,15000,3,December-March,Yes
+Somnath,Gujarat,Spiritual,9000,3,September-March,Yes
+Dwarka,Gujarat,Spiritual,9000,3,October-March,Yes
+Statue of Unity,Gujarat,Historical,12000,3,October-March,Yes
+Mumbai,Maharashtra,City,15000,3,October-February,Yes
+Pune,Maharashtra,City,10000,3,July-February,Yes
+Lonavala,Maharashtra,Hill Station,12000,3,June-September,Yes
+Mahabaleshwar,Maharashtra,Hill Station,11000,3,December-February,Yes
+Ajanta Ellora,Maharashtra,Historical,12000,3,June-March,Yes
+Nashik,Maharashtra,Spiritual,9000,3,October-March,Yes
+Panchgani,Maharashtra,Hill Station,10000,3,September-May,Yes
+Shirdi,Maharashtra,Spiritual,8000,3,June-March,Yes
+Alibaug,Maharashtra,Beach,11000,3,November-March,Yes
+North Goa,Goa,Beach,14000,3,November-February,Yes
+South Goa,Goa,Beach,16000,3,November-February,Yes
+Panjim,Goa,Historical,12000,3,October-April,Yes
+Daman,Dadra & Nagar Haveli and Daman & Diu,Beach,9000,3,October-March,Yes
+Diu,Dadra & Nagar Haveli and Daman & Diu,Beach,10000,3,November-February,Yes
+Bhopal,Madhya Pradesh,City,8000,3,October-March,Yes
+Indore,Madhya Pradesh,City,9000,3,October-March,Yes
+Khajuraho,Madhya Pradesh,Historical,11000,3,October-February,Yes
+Ujjain,Madhya Pradesh,Spiritual,8000,3,October-March,Yes
+Bandhavgarh,Madhya Pradesh,Wildlife,16000,3,October-June,Yes
+Kanha,Madhya Pradesh,Wildlife,15000,3,October-June,Yes
+Pachmarhi,Madhya Pradesh,Hill Station,10000,3,October-June,Yes
+Gwalior,Madhya Pradesh,Historical,9000,3,October-March,Yes
+Raipur,Chhattisgarh,City,8000,3,October-March,Yes
+Chitrakote,Chhattisgarh,Nature,9000,3,July-October,Yes
+Jagdalpur,Chhattisgarh,Nature,8000,3,October-March,Yes
+Kolkata,West Bengal,City,10000,3,October-March,Yes
+Darjeeling,West Bengal,Hill Station,12000,3,March-May,Yes
+Sundarbans,West Bengal,Wildlife,14000,3,September-March,Yes
+Digha,West Bengal,Beach,7000,3,October-March,Yes
+Siliguri,West Bengal,City,8000,3,October-March,Yes
+Kalimpong,West Bengal,Hill Station,11000,3,March-May,Yes
+Bhubaneswar,Odisha,Spiritual,8000,3,October-March,Yes
+Puri,Odisha,Spiritual,9000,3,October-March,Yes
+Konark,Odisha,Historical,9000,3,October-March,Yes
+Chilika Lake,Odisha,Nature,10000,3,November-February,Yes
+Cuttack,Odisha,Historical,7000,3,October-March,Yes
+Patna,Bihar,City,7000,3,October-March,Yes
+Bodh Gaya,Bihar,Spiritual,9000,3,October-March,Yes
+Nalanda,Bihar,Historical,8000,3,October-March,Yes
+Rajgir,Bihar,Historical,8000,3,October-March,Yes
+Ranchi,Jharkhand,Nature,8000,3,October-May,Yes
+Deoghar,Jharkhand,Spiritual,7000,3,July-March,Yes
+Hazaribagh,Jharkhand,Nature,8000,3,October-March,Yes
+Gangtok,Sikkim,Hill Station,13000,3,March-May,Yes
+Pelling,Sikkim,Nature,12000,3,February-May,Yes
+Nathu La,Sikkim,Adventure,15000,3,May-October,Yes
+Lachung,Sikkim,Nature,14000,3,October-June,Yes
+Lachen,Sikkim,Nature,14000,3,October-June,Yes
+Guwahati,Assam,City,9000,3,October-March,Yes
+Kaziranga,Assam,Wildlife,15000,3,November-April,Yes
+Majuli,Assam,Nature,10000,3,October-March,Yes
+Shillong,Meghalaya,Hill Station,12000,3,September-May,Yes
+Cherrapunji,Meghalaya,Nature,13000,3,September-May,Yes
+Dawki,Meghalaya,Nature,11000,3,November-May,Yes
+Tawang,Arunachal Pradesh,Spiritual,16000,3,March-October,Yes
+Ziro Valley,Arunachal Pradesh,Nature,14000,3,March-October,Yes
+Kohima,Nagaland,Historical,12000,3,October-May,Yes
+Dimapur,Nagaland,City,10000,3,October-March,Yes
+Agartala,Tripura,Historical,9000,3,October-March,Yes
+Aizawl,Mizoram,Nature,11000,3,October-March,Yes
+Imphal,Manipur,Historical,10000,3,October-March,Yes
+Hyderabad,Telangana,Historical,11000,3,October-March,Yes
+Warangal,Telangana,Historical,8000,3,October-March,Yes
+Visakhapatnam,Andhra Pradesh,Beach,10000,3,October-March,Yes
+Tirupati,Andhra Pradesh,Spiritual,9000,3,September-March,Yes
+Araku Valley,Andhra Pradesh,Hill Station,10000,3,September-February,Yes
+Vijayawada,Andhra Pradesh,City,8000,3,October-March,Yes
+Amaravati,Andhra Pradesh,Spiritual,8000,3,October-March,Yes
+Bengaluru,Karnataka,City,12000,3,September-February,Yes
+Mysuru,Karnataka,Historical,10000,3,October-February,Yes
+Coorg,Karnataka,Nature,12000,3,October-February,Yes
+Hampi,Karnataka,Historical,10000,3,October-February,Yes
+Gokarna,Karnataka,Beach,9000,3,October-March,Yes
+Chikmagalur,Karnataka,Hill Station,11000,3,September-May,Yes
+Udupi,Karnataka,Spiritual,8000,3,October-March,Yes
+Bandipur,Karnataka,Wildlife,14000,3,October-May,Yes
+Dandeli,Karnataka,Adventure,10000,3,October-May,Yes
+Chennai,Tamil Nadu,City,11000,3,November-February,Yes
+Ooty,Tamil Nadu,Hill Station,10000,3,September-January,Yes
+Kodaikanal,Tamil Nadu,Hill Station,11000,3,September-May,Yes
+Mahabalipuram,Tamil Nadu,Historical,9000,3,November-February,Yes
+Madurai,Tamil Nadu,Spiritual,9000,3,October-March,Yes
+Rameswaram,Tamil Nadu,Spiritual,10000,3,October-April,Yes
+Kanyakumari,Tamil Nadu,Nature,9000,3,October-March,Yes
+Coimbatore,Tamil Nadu,City,9000,3,September-March,Yes
+Thanjavur,Tamil Nadu,Historical,8000,3,October-March,Yes
+Yercaud,Tamil Nadu,Hill Station,9000,3,October-June,Yes
+Kochi,Kerala,Historical,11000,3,October-March,Yes
+Munnar,Kerala,Hill Station,12000,3,September-May,Yes
+Alleppey,Kerala,Nature,13000,3,September-March,Yes
+Wayanad,Kerala,Nature,11000,3,October-May,Yes
+Thiruvananthapuram,Kerala,City,10000,3,October-March,Yes
+Kovalam,Kerala,Beach,12000,3,September-March,Yes
+Thekkady,Kerala,Wildlife,11000,3,October-May,Yes
+Varkala,Kerala,Beach,10000,3,October-March,Yes
+Kumarakom,Kerala,Nature,13000,3,September-March,Yes
+Bekal,Kerala,Historical,12000,3,October-March,Yes
+Port Blair,Andaman & Nicobar Islands,Historical,18000,3,October-May,Yes
+Havelock Island,Andaman & Nicobar Islands,Beach,22000,3,October-May,Yes
+Neil Island,Andaman & Nicobar Islands,Beach,20000,3,October-May,Yes
+Baratang Island,Andaman & Nicobar Islands,Nature,18000,3,October-May,Yes
+Agatti,Lakshadweep,Beach,25000,3,October-May,Yes
+Bangaram,Lakshadweep,Beach,28000,3,October-May,Yes
+Kavaratti,Lakshadweep,Beach,24000,3,October-May,Yes
+Puducherry,Puducherry,Beach,11000,3,October-March,Yes
+Auroville,Puducherry,Spiritual,10000,3,October-March,Yes

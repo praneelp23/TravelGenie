@@ -1,0 +1,451 @@
+Destination,Hotel,Price,Rating
+Srinagar,Hotel Srinagar Residency,1641,3.8
+Srinagar,Srinagar Grand Plaza,2908,4.3
+Srinagar,The Royal Srinagar Resort & Spa,7575,4.8
+Gulmarg,Hotel Gulmarg Residency,2065,3.7
+Gulmarg,Gulmarg Grand Plaza,2888,4.3
+Gulmarg,The Royal Gulmarg Resort & Spa,6092,4.9
+Pahalgam,Hotel Pahalgam Residency,1604,3.5
+Pahalgam,Pahalgam Grand Plaza,3497,4.2
+Pahalgam,The Royal Pahalgam Resort & Spa,8461,4.6
+Leh,Hotel Leh Residency,2115,3.6
+Leh,Leh Grand Plaza,3129,4.2
+Leh,The Royal Leh Resort & Spa,9422,4.8
+Nubra Valley,Hotel Nubra Valley Residency,2068,3.6
+Nubra Valley,Nubra Valley Grand Plaza,2899,4.3
+Nubra Valley,The Royal Nubra Valley Resort & Spa,9114,4.8
+Pangong Tso,Hotel Pangong Tso Residency,1889,3.5
+Pangong Tso,Pangong Tso Grand Plaza,3664,4.2
+Pangong Tso,The Royal Pangong Tso Resort & Spa,9033,4.8
+Shimla,Hotel Shimla Residency,2039,3.7
+Shimla,Shimla Grand Plaza,4278,4.2
+Shimla,The Royal Shimla Resort & Spa,7693,4.6
+Manali,Hotel Manali Residency,1989,3.7
+Manali,Manali Grand Plaza,4769,4.0
+Manali,The Royal Manali Resort & Spa,10046,4.8
+Dharamshala,Hotel Dharamshala Residency,1511,3.7
+Dharamshala,Dharamshala Grand Plaza,4006,4.2
+Dharamshala,The Royal Dharamshala Resort & Spa,7725,4.6
+Dalhousie,Hotel Dalhousie Residency,1820,3.5
+Dalhousie,Dalhousie Grand Plaza,4109,4.3
+Dalhousie,The Royal Dalhousie Resort & Spa,6546,4.6
+Spiti Valley,Hotel Spiti Valley Residency,1308,3.8
+Spiti Valley,Spiti Valley Grand Plaza,4466,4.4
+Spiti Valley,The Royal Spiti Valley Resort & Spa,9619,4.5
+Kasol,Hotel Kasol Residency,1310,3.4
+Kasol,Kasol Grand Plaza,2835,4.2
+Kasol,The Royal Kasol Resort & Spa,9270,4.8
+Rishikesh,Hotel Rishikesh Residency,1658,3.4
+Rishikesh,Rishikesh Grand Plaza,4189,4.0
+Rishikesh,The Royal Rishikesh Resort & Spa,8823,4.6
+Nainital,Hotel Nainital Residency,2039,3.9
+Nainital,Nainital Grand Plaza,3859,4.1
+Nainital,The Royal Nainital Resort & Spa,8588,4.8
+Mussoorie,Hotel Mussoorie Residency,1633,3.8
+Mussoorie,Mussoorie Grand Plaza,3445,4.4
+Mussoorie,The Royal Mussoorie Resort & Spa,9690,4.8
+Jim Corbett,Hotel Jim Corbett Residency,2166,3.6
+Jim Corbett,Jim Corbett Grand Plaza,2959,4.3
+Jim Corbett,The Royal Jim Corbett Resort & Spa,10352,4.8
+Auli,Hotel Auli Residency,1224,3.4
+Auli,Auli Grand Plaza,3632,4.2
+Auli,The Royal Auli Resort & Spa,8809,4.6
+Haridwar,Hotel Haridwar Residency,1368,3.5
+Haridwar,Haridwar Grand Plaza,4629,4.3
+Haridwar,The Royal Haridwar Resort & Spa,9364,4.8
+Kedarnath,Hotel Kedarnath Residency,1987,3.6
+Kedarnath,Kedarnath Grand Plaza,4703,4.1
+Kedarnath,The Royal Kedarnath Resort & Spa,8903,4.8
+Badrinath,Hotel Badrinath Residency,1556,3.8
+Badrinath,Badrinath Grand Plaza,3548,4.4
+Badrinath,The Royal Badrinath Resort & Spa,6260,4.8
+Amritsar,Hotel Amritsar Residency,1234,3.5
+Amritsar,Amritsar Grand Plaza,4271,4.4
+Amritsar,The Royal Amritsar Resort & Spa,7383,4.7
+Chandigarh,Hotel Chandigarh Residency,1667,3.7
+Chandigarh,Chandigarh Grand Plaza,3949,4.0
+Chandigarh,The Royal Chandigarh Resort & Spa,10786,4.6
+Agra,Hotel Agra Residency,1438,3.9
+Agra,Agra Grand Plaza,3341,4.2
+Agra,The Royal Agra Resort & Spa,8066,4.5
+Varanasi,Hotel Varanasi Residency,2056,3.7
+Varanasi,Varanasi Grand Plaza,4723,4.1
+Varanasi,The Royal Varanasi Resort & Spa,9295,4.7
+Lucknow,Hotel Lucknow Residency,1805,3.6
+Lucknow,Lucknow Grand Plaza,4744,4.2
+Lucknow,The Royal Lucknow Resort & Spa,8077,4.8
+Mathura,Hotel Mathura Residency,1607,3.8
+Mathura,Mathura Grand Plaza,3119,4.0
+Mathura,The Royal Mathura Resort & Spa,10631,4.5
+Vrindavan,Hotel Vrindavan Residency,1583,3.9
+Vrindavan,Vrindavan Grand Plaza,3632,4.2
+Vrindavan,The Royal Vrindavan Resort & Spa,10584,4.5
+Ayodhya,Hotel Ayodhya Residency,1668,3.4
+Ayodhya,Ayodhya Grand Plaza,4096,4.2
+Ayodhya,The Royal Ayodhya Resort & Spa,10465,4.7
+Prayagraj,Hotel Prayagraj Residency,1570,3.5
+Prayagraj,Prayagraj Grand Plaza,4363,4.0
+Prayagraj,The Royal Prayagraj Resort & Spa,10811,4.8
+New Delhi,Hotel New Delhi Residency,1377,3.6
+New Delhi,New Delhi Grand Plaza,3740,4.2
+New Delhi,The Royal New Delhi Resort & Spa,8719,4.5
+Jaipur,Hotel Jaipur Residency,1468,3.4
+Jaipur,Jaipur Grand Plaza,3534,4.1
+Jaipur,The Royal Jaipur Resort & Spa,8043,4.8
+Udaipur,Hotel Udaipur Residency,1780,3.4
+Udaipur,Udaipur Grand Plaza,4198,4.4
+Udaipur,The Royal Udaipur Resort & Spa,6032,4.7
+Jodhpur,Hotel Jodhpur Residency,1705,3.5
+Jodhpur,Jodhpur Grand Plaza,3859,4.3
+Jodhpur,The Royal Jodhpur Resort & Spa,8115,4.9
+Jaisalmer,Hotel Jaisalmer Residency,1263,3.8
+Jaisalmer,Jaisalmer Grand Plaza,3920,4.3
+Jaisalmer,The Royal Jaisalmer Resort & Spa,9061,4.6
+Pushkar,Hotel Pushkar Residency,2095,3.6
+Pushkar,Pushkar Grand Plaza,4202,4.1
+Pushkar,The Royal Pushkar Resort & Spa,7788,4.7
+Mount Abu,Hotel Mount Abu Residency,1497,3.5
+Mount Abu,Mount Abu Grand Plaza,4370,4.2
+Mount Abu,The Royal Mount Abu Resort & Spa,6245,4.8
+Bikaner,Hotel Bikaner Residency,1653,3.8
+Bikaner,Bikaner Grand Plaza,3165,4.3
+Bikaner,The Royal Bikaner Resort & Spa,8393,4.7
+Ranthambore,Hotel Ranthambore Residency,1879,3.8
+Ranthambore,Ranthambore Grand Plaza,2986,4.3
+Ranthambore,The Royal Ranthambore Resort & Spa,7304,4.7
+Ahmedabad,Hotel Ahmedabad Residency,1977,3.7
+Ahmedabad,Ahmedabad Grand Plaza,2874,4.2
+Ahmedabad,The Royal Ahmedabad Resort & Spa,8015,4.8
+Kutch,Hotel Kutch Residency,2117,4.0
+Kutch,Kutch Grand Plaza,3585,4.3
+Kutch,The Royal Kutch Resort & Spa,7204,4.6
+Gir,Hotel Gir Residency,1998,4.0
+Gir,Gir Grand Plaza,3476,4.3
+Gir,The Royal Gir Resort & Spa,6507,4.6
+Somnath,Hotel Somnath Residency,2132,3.7
+Somnath,Somnath Grand Plaza,3024,4.3
+Somnath,The Royal Somnath Resort & Spa,7958,4.9
+Dwarka,Hotel Dwarka Residency,2126,3.7
+Dwarka,Dwarka Grand Plaza,4168,4.3
+Dwarka,The Royal Dwarka Resort & Spa,9967,4.9
+Statue of Unity,Hotel Statue of Unity Residency,1576,3.5
+Statue of Unity,Statue of Unity Grand Plaza,4613,4.1
+Statue of Unity,The Royal Statue of Unity Resort & Spa,7520,4.7
+Mumbai,Hotel Mumbai Residency,1617,3.8
+Mumbai,Mumbai Grand Plaza,4079,4.0
+Mumbai,The Royal Mumbai Resort & Spa,8049,4.6
+Pune,Hotel Pune Residency,2031,3.7
+Pune,Pune Grand Plaza,4662,4.0
+Pune,The Royal Pune Resort & Spa,6640,4.8
+Lonavala,Hotel Lonavala Residency,2187,3.7
+Lonavala,Lonavala Grand Plaza,4693,4.0
+Lonavala,The Royal Lonavala Resort & Spa,10949,4.6
+Mahabaleshwar,Hotel Mahabaleshwar Residency,1396,3.9
+Mahabaleshwar,Mahabaleshwar Grand Plaza,3513,4.1
+Mahabaleshwar,The Royal Mahabaleshwar Resort & Spa,7950,4.8
+Ajanta Ellora,Hotel Ajanta Ellora Residency,1238,3.5
+Ajanta Ellora,Ajanta Ellora Grand Plaza,2977,4.2
+Ajanta Ellora,The Royal Ajanta Ellora Resort & Spa,9661,4.6
+Nashik,Hotel Nashik Residency,2096,3.7
+Nashik,Nashik Grand Plaza,3703,4.2
+Nashik,The Royal Nashik Resort & Spa,7872,4.7
+Panchgani,Hotel Panchgani Residency,1756,3.4
+Panchgani,Panchgani Grand Plaza,3803,4.3
+Panchgani,The Royal Panchgani Resort & Spa,7984,4.7
+Shirdi,Hotel Shirdi Residency,1642,3.6
+Shirdi,Shirdi Grand Plaza,3589,4.2
+Shirdi,The Royal Shirdi Resort & Spa,8527,4.6
+Alibaug,Hotel Alibaug Residency,1581,3.7
+Alibaug,Alibaug Grand Plaza,2988,4.3
+Alibaug,The Royal Alibaug Resort & Spa,10339,4.7
+North Goa,Hotel North Goa Residency,1341,3.6
+North Goa,North Goa Grand Plaza,3382,4.4
+North Goa,The Royal North Goa Resort & Spa,9572,4.9
+South Goa,Hotel South Goa Residency,1852,3.8
+South Goa,South Goa Grand Plaza,3131,4.0
+South Goa,The Royal South Goa Resort & Spa,6460,4.6
+Panjim,Hotel Panjim Residency,1821,3.7
+Panjim,Panjim Grand Plaza,4186,4.1
+Panjim,The Royal Panjim Resort & Spa,8817,4.7
+Daman,Hotel Daman Residency,1244,3.6
+Daman,Daman Grand Plaza,3784,4.3
+Daman,The Royal Daman Resort & Spa,6079,4.9
+Diu,Hotel Diu Residency,1842,3.6
+Diu,Diu Grand Plaza,3042,4.1
+Diu,The Royal Diu Resort & Spa,8879,4.9
+Bhopal,Hotel Bhopal Residency,1699,3.6
+Bhopal,Bhopal Grand Plaza,3743,4.3
+Bhopal,The Royal Bhopal Resort & Spa,9680,4.6
+Indore,Hotel Indore Residency,1524,3.8
+Indore,Indore Grand Plaza,3602,4.4
+Indore,The Royal Indore Resort & Spa,8052,4.8
+Khajuraho,Hotel Khajuraho Residency,1318,3.5
+Khajuraho,Khajuraho Grand Plaza,4054,4.2
+Khajuraho,The Royal Khajuraho Resort & Spa,10928,4.8
+Ujjain,Hotel Ujjain Residency,1868,3.5
+Ujjain,Ujjain Grand Plaza,4313,4.1
+Ujjain,The Royal Ujjain Resort & Spa,7699,4.7
+Bandhavgarh,Hotel Bandhavgarh Residency,1809,3.8
+Bandhavgarh,Bandhavgarh Grand Plaza,3606,4.1
+Bandhavgarh,The Royal Bandhavgarh Resort & Spa,7821,4.8
+Kanha,Hotel Kanha Residency,1244,3.8
+Kanha,Kanha Grand Plaza,4458,4.2
+Kanha,The Royal Kanha Resort & Spa,10880,4.8
+Pachmarhi,Hotel Pachmarhi Residency,1978,3.7
+Pachmarhi,Pachmarhi Grand Plaza,3877,4.0
+Pachmarhi,The Royal Pachmarhi Resort & Spa,7265,4.8
+Gwalior,Hotel Gwalior Residency,1631,3.6
+Gwalior,Gwalior Grand Plaza,4175,4.3
+Gwalior,The Royal Gwalior Resort & Spa,9316,4.7
+Raipur,Hotel Raipur Residency,1563,4.0
+Raipur,Raipur Grand Plaza,3832,4.2
+Raipur,The Royal Raipur Resort & Spa,6580,4.8
+Chitrakote,Hotel Chitrakote Residency,2188,3.6
+Chitrakote,Chitrakote Grand Plaza,4331,4.1
+Chitrakote,The Royal Chitrakote Resort & Spa,9703,4.6
+Jagdalpur,Hotel Jagdalpur Residency,1645,3.7
+Jagdalpur,Jagdalpur Grand Plaza,4547,4.2
+Jagdalpur,The Royal Jagdalpur Resort & Spa,9918,4.7
+Kolkata,Hotel Kolkata Residency,1249,3.6
+Kolkata,Kolkata Grand Plaza,4170,4.2
+Kolkata,The Royal Kolkata Resort & Spa,6623,4.9
+Darjeeling,Hotel Darjeeling Residency,1547,3.7
+Darjeeling,Darjeeling Grand Plaza,2846,4.2
+Darjeeling,The Royal Darjeeling Resort & Spa,9614,4.7
+Sundarbans,Hotel Sundarbans Residency,1791,3.5
+Sundarbans,Sundarbans Grand Plaza,3091,4.1
+Sundarbans,The Royal Sundarbans Resort & Spa,9287,4.6
+Digha,Hotel Digha Residency,1298,3.7
+Digha,Digha Grand Plaza,2875,4.3
+Digha,The Royal Digha Resort & Spa,10830,4.7
+Siliguri,Hotel Siliguri Residency,1521,3.9
+Siliguri,Siliguri Grand Plaza,3094,4.3
+Siliguri,The Royal Siliguri Resort & Spa,9695,4.6
+Kalimpong,Hotel Kalimpong Residency,1619,3.9
+Kalimpong,Kalimpong Grand Plaza,4217,4.1
+Kalimpong,The Royal Kalimpong Resort & Spa,6532,4.6
+Bhubaneswar,Hotel Bhubaneswar Residency,1527,3.4
+Bhubaneswar,Bhubaneswar Grand Plaza,3859,4.2
+Bhubaneswar,The Royal Bhubaneswar Resort & Spa,10297,4.8
+Puri,Hotel Puri Residency,1841,3.5
+Puri,Puri Grand Plaza,3954,4.2
+Puri,The Royal Puri Resort & Spa,9081,4.6
+Konark,Hotel Konark Residency,2054,3.7
+Konark,Konark Grand Plaza,3412,4.4
+Konark,The Royal Konark Resort & Spa,10458,4.6
+Chilika Lake,Hotel Chilika Lake Residency,1262,3.5
+Chilika Lake,Chilika Lake Grand Plaza,3134,4.3
+Chilika Lake,The Royal Chilika Lake Resort & Spa,9247,4.7
+Cuttack,Hotel Cuttack Residency,1961,3.7
+Cuttack,Cuttack Grand Plaza,3006,4.2
+Cuttack,The Royal Cuttack Resort & Spa,7260,4.6
+Patna,Hotel Patna Residency,1440,3.5
+Patna,Patna Grand Plaza,3033,4.1
+Patna,The Royal Patna Resort & Spa,9984,4.8
+Bodh Gaya,Hotel Bodh Gaya Residency,1846,3.9
+Bodh Gaya,Bodh Gaya Grand Plaza,2858,4.1
+Bodh Gaya,The Royal Bodh Gaya Resort & Spa,7651,4.6
+Nalanda,Hotel Nalanda Residency,1335,3.5
+Nalanda,Nalanda Grand Plaza,4075,4.1
+Nalanda,The Royal Nalanda Resort & Spa,6238,4.8
+Rajgir,Hotel Rajgir Residency,1394,3.8
+Rajgir,Rajgir Grand Plaza,3127,4.3
+Rajgir,The Royal Rajgir Resort & Spa,9973,4.6
+Ranchi,Hotel Ranchi Residency,1220,3.7
+Ranchi,Ranchi Grand Plaza,3605,4.1
+Ranchi,The Royal Ranchi Resort & Spa,8647,4.6
+Deoghar,Hotel Deoghar Residency,1307,3.4
+Deoghar,Deoghar Grand Plaza,3172,4.1
+Deoghar,The Royal Deoghar Resort & Spa,9299,4.9
+Hazaribagh,Hotel Hazaribagh Residency,1579,3.8
+Hazaribagh,Hazaribagh Grand Plaza,3271,4.3
+Hazaribagh,The Royal Hazaribagh Resort & Spa,10231,4.6
+Gangtok,Hotel Gangtok Residency,1687,3.9
+Gangtok,Gangtok Grand Plaza,3416,4.0
+Gangtok,The Royal Gangtok Resort & Spa,8196,4.6
+Pelling,Hotel Pelling Residency,1442,3.6
+Pelling,Pelling Grand Plaza,4549,4.2
+Pelling,The Royal Pelling Resort & Spa,10396,4.8
+Nathu La,Hotel Nathu La Residency,1608,3.9
+Nathu La,Nathu La Grand Plaza,3613,4.3
+Nathu La,The Royal Nathu La Resort & Spa,7848,4.9
+Lachung,Hotel Lachung Residency,1660,4.0
+Lachung,Lachung Grand Plaza,4083,4.3
+Lachung,The Royal Lachung Resort & Spa,6180,4.6
+Lachen,Hotel Lachen Residency,2015,3.8
+Lachen,Lachen Grand Plaza,4772,4.1
+Lachen,The Royal Lachen Resort & Spa,8445,4.5
+Guwahati,Hotel Guwahati Residency,1491,3.5
+Guwahati,Guwahati Grand Plaza,3914,4.0
+Guwahati,The Royal Guwahati Resort & Spa,9812,4.7
+Kaziranga,Hotel Kaziranga Residency,2178,3.8
+Kaziranga,Kaziranga Grand Plaza,4713,4.3
+Kaziranga,The Royal Kaziranga Resort & Spa,7870,4.6
+Majuli,Hotel Majuli Residency,1953,3.7
+Majuli,Majuli Grand Plaza,3250,4.3
+Majuli,The Royal Majuli Resort & Spa,8148,4.9
+Shillong,Hotel Shillong Residency,2037,3.4
+Shillong,Shillong Grand Plaza,3614,4.3
+Shillong,The Royal Shillong Resort & Spa,6268,4.9
+Cherrapunji,Hotel Cherrapunji Residency,1539,3.5
+Cherrapunji,Cherrapunji Grand Plaza,3554,4.0
+Cherrapunji,The Royal Cherrapunji Resort & Spa,10977,4.9
+Dawki,Hotel Dawki Residency,2054,3.5
+Dawki,Dawki Grand Plaza,2915,4.2
+Dawki,The Royal Dawki Resort & Spa,8606,4.6
+Tawang,Hotel Tawang Residency,1731,3.4
+Tawang,Tawang Grand Plaza,4767,4.3
+Tawang,The Royal Tawang Resort & Spa,9601,4.7
+Ziro Valley,Hotel Ziro Valley Residency,1595,3.6
+Ziro Valley,Ziro Valley Grand Plaza,3596,4.1
+Ziro Valley,The Royal Ziro Valley Resort & Spa,9771,4.9
+Kohima,Hotel Kohima Residency,2126,3.9
+Kohima,Kohima Grand Plaza,4005,4.1
+Kohima,The Royal Kohima Resort & Spa,8364,4.8
+Dimapur,Hotel Dimapur Residency,1972,3.9
+Dimapur,Dimapur Grand Plaza,4178,4.3
+Dimapur,The Royal Dimapur Resort & Spa,10010,4.9
+Agartala,Hotel Agartala Residency,1422,3.6
+Agartala,Agartala Grand Plaza,3418,4.0
+Agartala,The Royal Agartala Resort & Spa,7611,4.6
+Aizawl,Hotel Aizawl Residency,1663,3.8
+Aizawl,Aizawl Grand Plaza,3743,4.1
+Aizawl,The Royal Aizawl Resort & Spa,9870,4.7
+Imphal,Hotel Imphal Residency,2050,3.6
+Imphal,Imphal Grand Plaza,4795,4.3
+Imphal,The Royal Imphal Resort & Spa,7081,4.8
+Hyderabad,Hotel Hyderabad Residency,1676,3.5
+Hyderabad,Hyderabad Grand Plaza,2855,4.0
+Hyderabad,The Royal Hyderabad Resort & Spa,7039,4.6
+Warangal,Hotel Warangal Residency,1388,3.5
+Warangal,Warangal Grand Plaza,3991,4.4
+Warangal,The Royal Warangal Resort & Spa,9435,4.5
+Visakhapatnam,Hotel Visakhapatnam Residency,1350,3.9
+Visakhapatnam,Visakhapatnam Grand Plaza,3699,4.1
+Visakhapatnam,The Royal Visakhapatnam Resort & Spa,8719,4.9
+Tirupati,Hotel Tirupati Residency,1338,3.5
+Tirupati,Tirupati Grand Plaza,3349,4.4
+Tirupati,The Royal Tirupati Resort & Spa,7669,4.6
+Araku Valley,Hotel Araku Valley Residency,1345,3.8
+Araku Valley,Araku Valley Grand Plaza,3800,4.0
+Araku Valley,The Royal Araku Valley Resort & Spa,6854,4.6
+Vijayawada,Hotel Vijayawada Residency,1633,3.4
+Vijayawada,Vijayawada Grand Plaza,4551,4.2
+Vijayawada,The Royal Vijayawada Resort & Spa,8134,4.7
+Amaravati,Hotel Amaravati Residency,2010,3.4
+Amaravati,Amaravati Grand Plaza,4297,4.3
+Amaravati,The Royal Amaravati Resort & Spa,7063,4.7
+Bengaluru,Hotel Bengaluru Residency,1389,3.7
+Bengaluru,Bengaluru Grand Plaza,4004,4.1
+Bengaluru,The Royal Bengaluru Resort & Spa,8417,4.9
+Mysuru,Hotel Mysuru Residency,1778,3.8
+Mysuru,Mysuru Grand Plaza,3642,4.0
+Mysuru,The Royal Mysuru Resort & Spa,7722,4.9
+Coorg,Hotel Coorg Residency,2095,3.5
+Coorg,Coorg Grand Plaza,2895,4.4
+Coorg,The Royal Coorg Resort & Spa,10570,4.7
+Hampi,Hotel Hampi Residency,2082,4.0
+Hampi,Hampi Grand Plaza,3557,4.3
+Hampi,The Royal Hampi Resort & Spa,7763,4.7
+Gokarna,Hotel Gokarna Residency,1593,3.6
+Gokarna,Gokarna Grand Plaza,4506,4.2
+Gokarna,The Royal Gokarna Resort & Spa,9520,4.5
+Chikmagalur,Hotel Chikmagalur Residency,1718,3.5
+Chikmagalur,Chikmagalur Grand Plaza,4135,4.1
+Chikmagalur,The Royal Chikmagalur Resort & Spa,8258,4.9
+Udupi,Hotel Udupi Residency,1211,3.4
+Udupi,Udupi Grand Plaza,4331,4.2
+Udupi,The Royal Udupi Resort & Spa,6502,4.9
+Bandipur,Hotel Bandipur Residency,1260,3.5
+Bandipur,Bandipur Grand Plaza,3025,4.1
+Bandipur,The Royal Bandipur Resort & Spa,9141,4.5
+Dandeli,Hotel Dandeli Residency,1916,3.7
+Dandeli,Dandeli Grand Plaza,4372,4.2
+Dandeli,The Royal Dandeli Resort & Spa,6543,4.6
+Chennai,Hotel Chennai Residency,1479,3.9
+Chennai,Chennai Grand Plaza,3508,4.3
+Chennai,The Royal Chennai Resort & Spa,10175,4.6
+Ooty,Hotel Ooty Residency,1650,4.0
+Ooty,Ooty Grand Plaza,3655,4.0
+Ooty,The Royal Ooty Resort & Spa,6979,4.9
+Kodaikanal,Hotel Kodaikanal Residency,1975,3.7
+Kodaikanal,Kodaikanal Grand Plaza,3708,4.0
+Kodaikanal,The Royal Kodaikanal Resort & Spa,7916,4.7
+Mahabalipuram,Hotel Mahabalipuram Residency,1370,3.8
+Mahabalipuram,Mahabalipuram Grand Plaza,3296,4.2
+Mahabalipuram,The Royal Mahabalipuram Resort & Spa,8639,4.8
+Madurai,Hotel Madurai Residency,1680,3.7
+Madurai,Madurai Grand Plaza,2864,4.0
+Madurai,The Royal Madurai Resort & Spa,9574,4.6
+Rameswaram,Hotel Rameswaram Residency,1327,3.5
+Rameswaram,Rameswaram Grand Plaza,4173,4.3
+Rameswaram,The Royal Rameswaram Resort & Spa,7744,4.5
+Kanyakumari,Hotel Kanyakumari Residency,1428,3.9
+Kanyakumari,Kanyakumari Grand Plaza,4674,4.4
+Kanyakumari,The Royal Kanyakumari Resort & Spa,10303,4.6
+Coimbatore,Hotel Coimbatore Residency,1243,4.0
+Coimbatore,Coimbatore Grand Plaza,3338,4.3
+Coimbatore,The Royal Coimbatore Resort & Spa,9567,4.6
+Thanjavur,Hotel Thanjavur Residency,1941,3.6
+Thanjavur,Thanjavur Grand Plaza,2893,4.2
+Thanjavur,The Royal Thanjavur Resort & Spa,9844,4.6
+Yercaud,Hotel Yercaud Residency,1381,3.8
+Yercaud,Yercaud Grand Plaza,3022,4.1
+Yercaud,The Royal Yercaud Resort & Spa,9403,4.6
+Kochi,Hotel Kochi Residency,1682,3.4
+Kochi,Kochi Grand Plaza,3591,4.3
+Kochi,The Royal Kochi Resort & Spa,6282,4.7
+Munnar,Hotel Munnar Residency,1592,3.9
+Munnar,Munnar Grand Plaza,3594,4.1
+Munnar,The Royal Munnar Resort & Spa,9947,4.6
+Alleppey,Hotel Alleppey Residency,1552,4.0
+Alleppey,Alleppey Grand Plaza,3388,4.0
+Alleppey,The Royal Alleppey Resort & Spa,6475,4.8
+Wayanad,Hotel Wayanad Residency,1603,3.6
+Wayanad,Wayanad Grand Plaza,4510,4.3
+Wayanad,The Royal Wayanad Resort & Spa,9153,4.5
+Thiruvananthapuram,Hotel Thiruvananthapuram Residency,1773,3.7
+Thiruvananthapuram,Thiruvananthapuram Grand Plaza,3286,4.3
+Thiruvananthapuram,The Royal Thiruvananthapuram Resort & Spa,9333,4.7
+Kovalam,Hotel Kovalam Residency,1751,3.8
+Kovalam,Kovalam Grand Plaza,2911,4.2
+Kovalam,The Royal Kovalam Resort & Spa,9852,4.7
+Thekkady,Hotel Thekkady Residency,1232,3.8
+Thekkady,Thekkady Grand Plaza,3110,4.0
+Thekkady,The Royal Thekkady Resort & Spa,9931,4.7
+Varkala,Hotel Varkala Residency,2141,3.8
+Varkala,Varkala Grand Plaza,4739,4.1
+Varkala,The Royal Varkala Resort & Spa,10466,4.6
+Kumarakom,Hotel Kumarakom Residency,1357,3.8
+Kumarakom,Kumarakom Grand Plaza,4043,4.3
+Kumarakom,The Royal Kumarakom Resort & Spa,8601,4.8
+Bekal,Hotel Bekal Residency,1994,3.4
+Bekal,Bekal Grand Plaza,3912,4.0
+Bekal,The Royal Bekal Resort & Spa,9107,4.8
+Port Blair,Hotel Port Blair Residency,1601,3.4
+Port Blair,Port Blair Grand Plaza,4229,4.3
+Port Blair,The Royal Port Blair Resort & Spa,10830,4.8
+Havelock Island,Hotel Havelock Island Residency,1289,3.8
+Havelock Island,Havelock Island Grand Plaza,2991,4.2
+Havelock Island,The Royal Havelock Island Resort & Spa,6697,4.8
+Neil Island,Hotel Neil Island Residency,1568,3.7
+Neil Island,Neil Island Grand Plaza,3826,4.3
+Neil Island,The Royal Neil Island Resort & Spa,8468,4.9
+Baratang Island,Hotel Baratang Island Residency,1437,3.8
+Baratang Island,Baratang Island Grand Plaza,3817,4.4
+Baratang Island,The Royal Baratang Island Resort & Spa,6882,4.9
+Agatti,Hotel Agatti Residency,1330,3.9
+Agatti,Agatti Grand Plaza,2989,4.4
+Agatti,The Royal Agatti Resort & Spa,6003,4.6
+Bangaram,Hotel Bangaram Residency,1540,3.7
+Bangaram,Bangaram Grand Plaza,4353,4.2
+Bangaram,The Royal Bangaram Resort & Spa,9452,4.6
+Kavaratti,Hotel Kavaratti Residency,1889,3.4
+Kavaratti,Kavaratti Grand Plaza,3831,4.1
+Kavaratti,The Royal Kavaratti Resort & Spa,6695,4.9
+Puducherry,Hotel Puducherry Residency,2168,3.5
+Puducherry,Puducherry Grand Plaza,3876,4.3
+Puducherry,The Royal Puducherry Resort & Spa,8690,4.7
+Auroville,Hotel Auroville Residency,1730,3.6
+Auroville,Auroville Grand Plaza,3343,4.1
+Auroville,The Royal Auroville Resort & Spa,6037,4.6

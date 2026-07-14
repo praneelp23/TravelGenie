@@ -1,0 +1,43 @@
+User,Destination,Date
+Pranav,Manali,2026-06-20
+Guest,Ooty,2026-06-19
+Pranav,Nubra Valley,2026-06-20
+Praneel,Rameswaram,2026-06-20
+Praneel,Cherrapunji,2026-06-20
+Praneel,Puducherry,2026-06-20
+Praneel,Rishikesh,2026-06-20
+Praneel,Udaipur,2026-06-20
+Praneel,Jaisalmer,2026-06-20
+Praneel,Gir,2026-06-20
+Praneel,Agatti,2026-06-20
+Praneel,Manali,2026-06-20
+Praneel,Shillong,2026-06-20
+Pranav,Auli,2026-06-20
+Pranav,Rishikesh,2026-06-20
+Pranav,Kanyakumari,2026-06-20
+Pranav,Kanyakumari,2026-06-20
+Praneel,Gir,2026-06-20
+John,Leh,2026-06-22
+John,Badrinath,2026-06-22
+John,Badrinath,2026-06-22
+John,Badrinath,2026-06-22
+John,Badrinath,2026-06-22
+John,Bangaram,2026-06-22
+John,Bangaram,2026-06-22
+John,Puducherry,2026-06-22
+John,Bangaram,2026-06-22
+John,Bangaram,2026-06-22
+John,Auli,2026-06-22
+Pranav,Ranthambore,2026-06-22
+Pranav,Ziro Valley,2026-06-22
+Pranav,Tawang,2026-06-22
+Pranav,Bangaram,2026-06-22
+Pranav,Ziro Valley,2026-07-12
+Pranav,Ziro Valley,2026-07-12
+Pranav,Ziro Valley,2026-07-12
+Pranav,Auroville,2026-07-12
+Pranav,Kutch,2026-07-12
+Pranav,Kutch,2026-07-12
+Pranav,Kutch,2026-07-12
+Pranav,Pune,2026-07-13
+Pranav,Pune,2026-07-13

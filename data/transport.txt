@@ -1,0 +1,451 @@
+Destination,TransportType,Cost
+Srinagar,Interstate Bus,1107
+Srinagar,Express Train Sleeper,979
+Srinagar,Commercial Flight,6403
+Gulmarg,Interstate Bus,929
+Gulmarg,Express Train Sleeper,1153
+Gulmarg,Commercial Flight,5465
+Pahalgam,Interstate Bus,965
+Pahalgam,Express Train Sleeper,1771
+Pahalgam,AC Private Cab,3724
+Leh,Interstate Bus,1032
+Leh,Express Train Sleeper,1425
+Leh,Commercial Flight,5566
+Nubra Valley,Interstate Bus,888
+Nubra Valley,Express Train Sleeper,874
+Nubra Valley,Commercial Flight,8418
+Pangong Tso,Interstate Bus,667
+Pangong Tso,Express Train Sleeper,1528
+Pangong Tso,Commercial Flight,8880
+Shimla,Interstate Bus,933
+Shimla,Express Train Sleeper,1689
+Shimla,Commercial Flight,5090
+Manali,Interstate Bus,515
+Manali,Express Train Sleeper,1260
+Manali,Commercial Flight,8441
+Dharamshala,Interstate Bus,507
+Dharamshala,Express Train Sleeper,854
+Dharamshala,AC Private Cab,3880
+Dalhousie,Interstate Bus,642
+Dalhousie,Express Train Sleeper,1150
+Dalhousie,Commercial Flight,9352
+Spiti Valley,Interstate Bus,486
+Spiti Valley,Express Train Sleeper,1851
+Spiti Valley,Commercial Flight,6990
+Kasol,Interstate Bus,883
+Kasol,Express Train Sleeper,1230
+Kasol,Commercial Flight,5190
+Rishikesh,Interstate Bus,591
+Rishikesh,Express Train Sleeper,1997
+Rishikesh,Commercial Flight,9174
+Nainital,Interstate Bus,493
+Nainital,Express Train Sleeper,1779
+Nainital,Commercial Flight,5822
+Mussoorie,Interstate Bus,507
+Mussoorie,Express Train Sleeper,824
+Mussoorie,Commercial Flight,5299
+Jim Corbett,Interstate Bus,945
+Jim Corbett,Express Train Sleeper,1487
+Jim Corbett,AC Private Cab,5762
+Auli,Interstate Bus,919
+Auli,Express Train Sleeper,1448
+Auli,Commercial Flight,4546
+Haridwar,Interstate Bus,1053
+Haridwar,Express Train Sleeper,1254
+Haridwar,Commercial Flight,4736
+Kedarnath,Interstate Bus,628
+Kedarnath,Express Train Sleeper,1879
+Kedarnath,AC Private Cab,4569
+Badrinath,Interstate Bus,566
+Badrinath,Express Train Sleeper,1641
+Badrinath,Commercial Flight,9154
+Amritsar,Interstate Bus,1121
+Amritsar,Express Train Sleeper,1285
+Amritsar,Commercial Flight,6164
+Chandigarh,Interstate Bus,1004
+Chandigarh,Express Train Sleeper,1366
+Chandigarh,AC Private Cab,3368
+Agra,Interstate Bus,937
+Agra,Express Train Sleeper,1867
+Agra,AC Private Cab,4860
+Varanasi,Interstate Bus,548
+Varanasi,Express Train Sleeper,991
+Varanasi,Commercial Flight,6741
+Lucknow,Interstate Bus,791
+Lucknow,Express Train Sleeper,885
+Lucknow,AC Private Cab,3778
+Mathura,Interstate Bus,915
+Mathura,Express Train Sleeper,1029
+Mathura,AC Private Cab,3875
+Vrindavan,Interstate Bus,1140
+Vrindavan,Express Train Sleeper,1533
+Vrindavan,Commercial Flight,6359
+Ayodhya,Interstate Bus,621
+Ayodhya,Express Train Sleeper,943
+Ayodhya,AC Private Cab,5699
+Prayagraj,Interstate Bus,484
+Prayagraj,Express Train Sleeper,1562
+Prayagraj,Commercial Flight,5476
+New Delhi,Interstate Bus,966
+New Delhi,Express Train Sleeper,1952
+New Delhi,Commercial Flight,6831
+Jaipur,Interstate Bus,771
+Jaipur,Express Train Sleeper,1086
+Jaipur,Commercial Flight,4649
+Udaipur,Interstate Bus,672
+Udaipur,Express Train Sleeper,1192
+Udaipur,Commercial Flight,5594
+Jodhpur,Interstate Bus,526
+Jodhpur,Express Train Sleeper,941
+Jodhpur,Commercial Flight,5285
+Jaisalmer,Interstate Bus,505
+Jaisalmer,Express Train Sleeper,1507
+Jaisalmer,AC Private Cab,4838
+Pushkar,Interstate Bus,656
+Pushkar,Express Train Sleeper,1450
+Pushkar,AC Private Cab,3734
+Mount Abu,Interstate Bus,1049
+Mount Abu,Express Train Sleeper,1488
+Mount Abu,Commercial Flight,9495
+Bikaner,Interstate Bus,760
+Bikaner,Express Train Sleeper,1590
+Bikaner,AC Private Cab,3963
+Ranthambore,Interstate Bus,1158
+Ranthambore,Express Train Sleeper,1611
+Ranthambore,Commercial Flight,5356
+Ahmedabad,Interstate Bus,829
+Ahmedabad,Express Train Sleeper,1555
+Ahmedabad,AC Private Cab,3499
+Kutch,Interstate Bus,561
+Kutch,Express Train Sleeper,1981
+Kutch,AC Private Cab,5100
+Gir,Interstate Bus,686
+Gir,Express Train Sleeper,1080
+Gir,Commercial Flight,8998
+Somnath,Interstate Bus,1010
+Somnath,Express Train Sleeper,1867
+Somnath,Commercial Flight,4715
+Dwarka,Interstate Bus,409
+Dwarka,Express Train Sleeper,1759
+Dwarka,AC Private Cab,3070
+Statue of Unity,Interstate Bus,582
+Statue of Unity,Express Train Sleeper,880
+Statue of Unity,Commercial Flight,5290
+Mumbai,Interstate Bus,1119
+Mumbai,Express Train Sleeper,1826
+Mumbai,AC Private Cab,4880
+Pune,Interstate Bus,479
+Pune,Express Train Sleeper,1747
+Pune,Commercial Flight,6839
+Lonavala,Interstate Bus,934
+Lonavala,Express Train Sleeper,1279
+Lonavala,Commercial Flight,5775
+Mahabaleshwar,Interstate Bus,853
+Mahabaleshwar,Express Train Sleeper,1805
+Mahabaleshwar,Commercial Flight,6351
+Ajanta Ellora,Interstate Bus,557
+Ajanta Ellora,Express Train Sleeper,1089
+Ajanta Ellora,AC Private Cab,5896
+Nashik,Interstate Bus,439
+Nashik,Express Train Sleeper,956
+Nashik,Commercial Flight,9248
+Panchgani,Interstate Bus,936
+Panchgani,Express Train Sleeper,1272
+Panchgani,Commercial Flight,5397
+Shirdi,Interstate Bus,499
+Shirdi,Express Train Sleeper,1165
+Shirdi,Commercial Flight,6845
+Alibaug,Interstate Bus,582
+Alibaug,Express Train Sleeper,1582
+Alibaug,Commercial Flight,7273
+North Goa,Interstate Bus,828
+North Goa,Express Train Sleeper,994
+North Goa,Commercial Flight,8419
+South Goa,Interstate Bus,1192
+South Goa,Express Train Sleeper,1413
+South Goa,Commercial Flight,4615
+Panjim,Interstate Bus,690
+Panjim,Express Train Sleeper,863
+Panjim,Commercial Flight,5907
+Daman,Interstate Bus,924
+Daman,Express Train Sleeper,1266
+Daman,Commercial Flight,4702
+Diu,Interstate Bus,756
+Diu,Express Train Sleeper,1843
+Diu,Commercial Flight,5298
+Bhopal,Interstate Bus,470
+Bhopal,Express Train Sleeper,903
+Bhopal,AC Private Cab,4472
+Indore,Interstate Bus,710
+Indore,Express Train Sleeper,1027
+Indore,Commercial Flight,5245
+Khajuraho,Interstate Bus,440
+Khajuraho,Express Train Sleeper,1583
+Khajuraho,AC Private Cab,4910
+Ujjain,Interstate Bus,626
+Ujjain,Express Train Sleeper,914
+Ujjain,Commercial Flight,4840
+Bandhavgarh,Interstate Bus,1151
+Bandhavgarh,Express Train Sleeper,1635
+Bandhavgarh,Commercial Flight,8041
+Kanha,Interstate Bus,1189
+Kanha,Express Train Sleeper,1728
+Kanha,Commercial Flight,6075
+Pachmarhi,Interstate Bus,1034
+Pachmarhi,Express Train Sleeper,1378
+Pachmarhi,Commercial Flight,7033
+Gwalior,Interstate Bus,833
+Gwalior,Express Train Sleeper,1949
+Gwalior,AC Private Cab,3835
+Raipur,Interstate Bus,1024
+Raipur,Express Train Sleeper,1570
+Raipur,Commercial Flight,7833
+Chitrakote,Interstate Bus,514
+Chitrakote,Express Train Sleeper,1921
+Chitrakote,AC Private Cab,3349
+Jagdalpur,Interstate Bus,590
+Jagdalpur,Express Train Sleeper,1236
+Jagdalpur,Commercial Flight,9371
+Kolkata,Interstate Bus,471
+Kolkata,Express Train Sleeper,1021
+Kolkata,AC Private Cab,4842
+Darjeeling,Interstate Bus,778
+Darjeeling,Express Train Sleeper,928
+Darjeeling,Commercial Flight,9485
+Sundarbans,Interstate Bus,974
+Sundarbans,Express Train Sleeper,998
+Sundarbans,Commercial Flight,5552
+Digha,Interstate Bus,451
+Digha,Express Train Sleeper,1314
+Digha,Commercial Flight,8117
+Siliguri,Interstate Bus,434
+Siliguri,Express Train Sleeper,1323
+Siliguri,Commercial Flight,7838
+Kalimpong,Interstate Bus,1068
+Kalimpong,Express Train Sleeper,1364
+Kalimpong,Commercial Flight,8680
+Bhubaneswar,Interstate Bus,842
+Bhubaneswar,Express Train Sleeper,1089
+Bhubaneswar,AC Private Cab,5732
+Puri,Interstate Bus,455
+Puri,Express Train Sleeper,1366
+Puri,Commercial Flight,4845
+Konark,Interstate Bus,1035
+Konark,Express Train Sleeper,1144
+Konark,Commercial Flight,6567
+Chilika Lake,Interstate Bus,1110
+Chilika Lake,Express Train Sleeper,961
+Chilika Lake,AC Private Cab,3957
+Cuttack,Interstate Bus,598
+Cuttack,Express Train Sleeper,1454
+Cuttack,AC Private Cab,5033
+Patna,Interstate Bus,913
+Patna,Express Train Sleeper,1070
+Patna,Commercial Flight,8362
+Bodh Gaya,Interstate Bus,937
+Bodh Gaya,Express Train Sleeper,1634
+Bodh Gaya,AC Private Cab,5592
+Nalanda,Interstate Bus,860
+Nalanda,Express Train Sleeper,846
+Nalanda,AC Private Cab,5382
+Rajgir,Interstate Bus,905
+Rajgir,Express Train Sleeper,1839
+Rajgir,Commercial Flight,6623
+Ranchi,Interstate Bus,693
+Ranchi,Express Train Sleeper,1938
+Ranchi,AC Private Cab,3653
+Deoghar,Interstate Bus,837
+Deoghar,Express Train Sleeper,1933
+Deoghar,Commercial Flight,6059
+Hazaribagh,Interstate Bus,538
+Hazaribagh,Express Train Sleeper,887
+Hazaribagh,Commercial Flight,4944
+Gangtok,Interstate Bus,758
+Gangtok,Express Train Sleeper,1014
+Gangtok,Commercial Flight,6837
+Pelling,Interstate Bus,463
+Pelling,Express Train Sleeper,1047
+Pelling,Commercial Flight,7992
+Nathu La,Interstate Bus,403
+Nathu La,Express Train Sleeper,1784
+Nathu La,Commercial Flight,7077
+Lachung,Interstate Bus,614
+Lachung,Express Train Sleeper,1210
+Lachung,AC Private Cab,4906
+Lachen,Interstate Bus,1107
+Lachen,Express Train Sleeper,1800
+Lachen,AC Private Cab,5230
+Guwahati,Interstate Bus,1161
+Guwahati,Express Train Sleeper,1496
+Guwahati,AC Private Cab,4369
+Kaziranga,Interstate Bus,653
+Kaziranga,Express Train Sleeper,1494
+Kaziranga,Commercial Flight,4929
+Majuli,Interstate Bus,424
+Majuli,Express Train Sleeper,1460
+Majuli,AC Private Cab,4899
+Shillong,Interstate Bus,753
+Shillong,Express Train Sleeper,1046
+Shillong,Commercial Flight,8929
+Cherrapunji,Interstate Bus,1108
+Cherrapunji,Express Train Sleeper,1156
+Cherrapunji,Commercial Flight,7995
+Dawki,Interstate Bus,427
+Dawki,Express Train Sleeper,1513
+Dawki,Commercial Flight,4630
+Tawang,Interstate Bus,1142
+Tawang,Express Train Sleeper,1176
+Tawang,AC Private Cab,5535
+Ziro Valley,Interstate Bus,927
+Ziro Valley,Express Train Sleeper,1781
+Ziro Valley,Commercial Flight,4970
+Kohima,Interstate Bus,514
+Kohima,Express Train Sleeper,1714
+Kohima,Commercial Flight,6030
+Dimapur,Interstate Bus,930
+Dimapur,Express Train Sleeper,1698
+Dimapur,Commercial Flight,7217
+Agartala,Interstate Bus,1104
+Agartala,Express Train Sleeper,1427
+Agartala,Commercial Flight,5513
+Aizawl,Interstate Bus,734
+Aizawl,Express Train Sleeper,1511
+Aizawl,AC Private Cab,5016
+Imphal,Interstate Bus,567
+Imphal,Express Train Sleeper,1112
+Imphal,Commercial Flight,8745
+Hyderabad,Interstate Bus,1071
+Hyderabad,Express Train Sleeper,1829
+Hyderabad,Commercial Flight,5731
+Warangal,Interstate Bus,448
+Warangal,Express Train Sleeper,1221
+Warangal,AC Private Cab,4607
+Visakhapatnam,Interstate Bus,853
+Visakhapatnam,Express Train Sleeper,1963
+Visakhapatnam,Commercial Flight,5597
+Tirupati,Interstate Bus,744
+Tirupati,Express Train Sleeper,1597
+Tirupati,AC Private Cab,3003
+Araku Valley,Interstate Bus,822
+Araku Valley,Express Train Sleeper,863
+Araku Valley,Commercial Flight,8927
+Vijayawada,Interstate Bus,580
+Vijayawada,Express Train Sleeper,1206
+Vijayawada,Commercial Flight,8776
+Amaravati,Interstate Bus,632
+Amaravati,Express Train Sleeper,1180
+Amaravati,Commercial Flight,4707
+Bengaluru,Interstate Bus,802
+Bengaluru,Express Train Sleeper,1364
+Bengaluru,AC Private Cab,5308
+Mysuru,Interstate Bus,507
+Mysuru,Express Train Sleeper,1291
+Mysuru,AC Private Cab,3236
+Coorg,Interstate Bus,969
+Coorg,Express Train Sleeper,1970
+Coorg,Commercial Flight,8298
+Hampi,Interstate Bus,964
+Hampi,Express Train Sleeper,1459
+Hampi,AC Private Cab,4295
+Gokarna,Interstate Bus,717
+Gokarna,Express Train Sleeper,1104
+Gokarna,Commercial Flight,4739
+Chikmagalur,Interstate Bus,996
+Chikmagalur,Express Train Sleeper,1479
+Chikmagalur,Commercial Flight,5080
+Udupi,Interstate Bus,767
+Udupi,Express Train Sleeper,1258
+Udupi,AC Private Cab,5620
+Bandipur,Interstate Bus,1189
+Bandipur,Express Train Sleeper,1081
+Bandipur,AC Private Cab,4964
+Dandeli,Interstate Bus,1200
+Dandeli,Express Train Sleeper,911
+Dandeli,Commercial Flight,7938
+Chennai,Interstate Bus,437
+Chennai,Express Train Sleeper,1095
+Chennai,Commercial Flight,6572
+Ooty,Interstate Bus,1109
+Ooty,Express Train Sleeper,1450
+Ooty,Commercial Flight,6012
+Kodaikanal,Interstate Bus,903
+Kodaikanal,Express Train Sleeper,922
+Kodaikanal,Commercial Flight,9451
+Mahabalipuram,Interstate Bus,995
+Mahabalipuram,Express Train Sleeper,1076
+Mahabalipuram,Commercial Flight,9090
+Madurai,Interstate Bus,1183
+Madurai,Express Train Sleeper,1229
+Madurai,Commercial Flight,7237
+Rameswaram,Interstate Bus,779
+Rameswaram,Express Train Sleeper,1192
+Rameswaram,Commercial Flight,8583
+Kanyakumari,Interstate Bus,494
+Kanyakumari,Express Train Sleeper,1175
+Kanyakumari,Commercial Flight,4547
+Coimbatore,Interstate Bus,766
+Coimbatore,Express Train Sleeper,1169
+Coimbatore,Commercial Flight,7552
+Thanjavur,Interstate Bus,946
+Thanjavur,Express Train Sleeper,1897
+Thanjavur,AC Private Cab,5728
+Yercaud,Interstate Bus,469
+Yercaud,Express Train Sleeper,1019
+Yercaud,Commercial Flight,4934
+Kochi,Interstate Bus,753
+Kochi,Express Train Sleeper,1236
+Kochi,AC Private Cab,3580
+Munnar,Interstate Bus,610
+Munnar,Express Train Sleeper,1281
+Munnar,Commercial Flight,8956
+Alleppey,Interstate Bus,902
+Alleppey,Express Train Sleeper,1500
+Alleppey,Commercial Flight,6081
+Wayanad,Interstate Bus,468
+Wayanad,Express Train Sleeper,1146
+Wayanad,Commercial Flight,5561
+Thiruvananthapuram,Interstate Bus,531
+Thiruvananthapuram,Express Train Sleeper,1849
+Thiruvananthapuram,Commercial Flight,8527
+Kovalam,Interstate Bus,797
+Kovalam,Express Train Sleeper,1254
+Kovalam,Commercial Flight,8869
+Thekkady,Interstate Bus,960
+Thekkady,Express Train Sleeper,1227
+Thekkady,Commercial Flight,5910
+Varkala,Interstate Bus,479
+Varkala,Express Train Sleeper,1098
+Varkala,Commercial Flight,8596
+Kumarakom,Interstate Bus,607
+Kumarakom,Express Train Sleeper,1417
+Kumarakom,AC Private Cab,5971
+Bekal,Interstate Bus,607
+Bekal,Express Train Sleeper,1287
+Bekal,AC Private Cab,5517
+Port Blair,Interstate Bus,783
+Port Blair,Express Train Sleeper,1418
+Port Blair,AC Private Cab,4692
+Havelock Island,Interstate Bus,450
+Havelock Island,Express Train Sleeper,1929
+Havelock Island,Commercial Flight,7961
+Neil Island,Interstate Bus,1152
+Neil Island,Express Train Sleeper,1232
+Neil Island,Commercial Flight,4869
+Baratang Island,Interstate Bus,709
+Baratang Island,Express Train Sleeper,1096
+Baratang Island,AC Private Cab,3400
+Agatti,Interstate Bus,465
+Agatti,Express Train Sleeper,1519
+Agatti,Commercial Flight,6804
+Bangaram,Interstate Bus,1074
+Bangaram,Express Train Sleeper,1062
+Bangaram,Commercial Flight,6109
+Kavaratti,Interstate Bus,758
+Kavaratti,Express Train Sleeper,1338
+Kavaratti,Commercial Flight,9182
+Puducherry,Interstate Bus,468
+Puducherry,Express Train Sleeper,1603
+Puducherry,Commercial Flight,7100
+Auroville,Interstate Bus,763
+Auroville,Express Train Sleeper,1604
+Auroville,Commercial Flight,4679
